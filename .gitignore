@@ -1,0 +1,77 @@
+ML_Modules/.DS_Store
+__pycache__/
+*.pyc
+.DS_Stores
+*pyc	
+*ML_Modules/__pycache__/
+ML_Modules/__pycache__/
+.python-version
+env/
+.env
+venv
+.DS_Store
+.vscode/
+/Library/
+/Logs/
+/Temp/
+/Obj/
+/Build/
+/Packages/
+/ProjectSettings/
+
+
+
+# Unity generated files
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+.lightmaps/
+
+# Visual Studio / Rider related files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# MonoDevelop generated files
+*.pidb
+*.pidb.meta
+
+# Cache files
+*.csproj.AssetImportSettings
+*.csproj.userprefs
+*.log
+*.orig
+*.bak
+*.stackdump
+
+# Unity package files
+*.unitypackage
+ExportedObj/
+
+# Scripts backups
+*_bak.cs
+
+# Editor-specific files
+*.DS_Store
+.DS_Store?
+Thumbs.db
+.Dummy
+
+# Files from the Asset Store
+/Assets/AssetStoreTools*
+
+# Compiled DLLs and other files from third-party tools
+*.dll
+*.pdb
+*.mdb

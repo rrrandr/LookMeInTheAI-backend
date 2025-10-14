@@ -1,0 +1,14 @@
+keras==3.3.3
+mediapipe==0.10.11
+numpy==1.24.3
+opencv_contrib_python==4.9.0.80
+opencv_python==4.9.0.80
+tensorflow==2.16.1
+websockets==11.0.3
+silero-vad==5.1
+soundfile==0.12.1
+requests==2.32.3
+python-dotenv==1.0.1
+ffmpeg-python==0.2.0
+kafka-python==2.0.2
+av==14.0.1
